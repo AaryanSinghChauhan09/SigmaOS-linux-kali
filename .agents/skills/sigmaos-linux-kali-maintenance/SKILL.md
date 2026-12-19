@@ -1,6 +1,6 @@
 ---
 name: sigmaos-linux-kali-maintenance
-description: Maintain SigmaOS-linux-kali (system): SigmaOS component: SigmaOS-linux-kali
+description: "Maintain SigmaOS-linux-kali (system): SigmaOS component: SigmaOS-linux-kali"
 ---
 
 # SigmaOS-linux-kali Maintenance & Parity Skill
