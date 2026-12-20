@@ -1,6 +1,6 @@
 # SigmaOS-linux-kali
 
-SigmaOS component: SigmaOS-linux-kali
+Linux distribution persona for SigmaOS.
 
 ## Overview
 
